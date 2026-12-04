@@ -1,5 +1,21 @@
 [
   {
+    "id": "lever_a2r60s",
+    "title": "Product Designer (Taipei)",
+    "company": "Nitra",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=nitra.com&sz=128",
+    "category": "creative",
+    "url": "https://jobs.lever.co/nitra/7dda7d46-1df8-4643-9c51-98ceb49d9f2b",
+    "source": "lever",
+    "tags": [
+      "Design"
+    ],
+    "postedAt": "2026-12-04T04:34:46.091Z",
+    "scrapedAt": "2026-12-04T10:46:15.981Z",
+    "region": "ww",
+    "employmentType": "full-time"
+  },
+  {
     "id": "greenhouse_ss4ptv",
     "title": "Product Designer Especialista I — Tribo Integradores",
     "company": "Stone",
@@ -11,7 +27,7 @@
       "Engenharia & Tecnologia"
     ],
     "postedAt": "2026-12-02T17:06:26-05:00",
-    "scrapedAt": "2026-12-03T21:02:45.609Z",
+    "scrapedAt": "2026-12-04T10:43:34.041Z",
     "description": "Sobre a Stone: Somos muito mais do que uma empresa de maquininhas! A Stone é uma empresa de tecnologia e serviços financeiros focada no(a) cliente. Nascemos com o propósito de ser protagonistas na tra",
     "region": "ww",
     "employmentType": "full-time"
@@ -28,7 +44,7 @@
       "939 Marketing - Creative Design"
     ],
     "postedAt": "2026-12-02T12:01:41-05:00",
-    "scrapedAt": "2026-12-03T21:02:00.491Z",
+    "scrapedAt": "2026-12-04T10:42:44.203Z",
     "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebra",
     "region": "ww",
     "employmentType": "full-time"
@@ -45,7 +61,7 @@
       "Marketing"
     ],
     "postedAt": "2026-12-02T09:20:19-05:00",
-    "scrapedAt": "2026-12-03T21:02:38.317Z",
+    "scrapedAt": "2026-12-04T10:43:26.032Z",
     "description": "The Company Mixtiles is a $350M+ profitable consumer brand reinventing how homes feel. We build products people didn't know they needed, and now can't imagine living without. Wall photos. Self-waterin",
     "region": "ww",
     "employmentType": "full-time"
@@ -62,7 +78,7 @@
       "400-Research and Development"
     ],
     "postedAt": "2026-12-01T03:18:52-05:00",
-    "scrapedAt": "2026-12-03T21:02:31.204Z",
+    "scrapedAt": "2026-12-04T10:43:18.406Z",
     "description": "About Ubiquiti At Ubiquiti Inc., we create technology platforms for Businesses, Smart Homes, and Internet Service Providers, driven by our goal to connect everyone, everywhere. To date, Ubiquiti has s",
     "region": "ww",
     "employmentType": "full-time"
@@ -79,7 +95,7 @@
       "Design "
     ],
     "postedAt": "2026-11-30T16:52:17-05:00",
-    "scrapedAt": "2026-12-03T21:02:30.308Z",
+    "scrapedAt": "2026-12-04T10:43:17.442Z",
     "description": "About Figure We’re Figure (Nasdaq: FIGR), and we’re building the future of capital markets with blockchain and AI. We make lending faster and cheaper for everyone by automating the origination process",
     "region": "ww",
     "employmentType": "full-time"
@@ -96,7 +112,7 @@
       "3250 - Circuits"
     ],
     "postedAt": "2026-11-30T13:32:36-05:00",
-    "scrapedAt": "2026-12-03T21:02:24.215Z",
+    "scrapedAt": "2026-12-04T10:43:10.291Z",
     "description": "PsiQuantum’s mission is to build the first useful quantum computers—machines capable of delivering the breakthroughs the field has long promised. Since our founding in 2016, our singular focus has bee",
     "region": "ww",
     "employmentType": "full-time"
@@ -113,7 +129,7 @@
       "Marketing & Communications"
     ],
     "postedAt": "2026-11-25T17:55:59-05:00",
-    "scrapedAt": "2026-12-03T21:02:23.180Z",
+    "scrapedAt": "2026-12-04T10:43:09.046Z",
     "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi",
     "region": "ww",
     "employmentType": "full-time"
@@ -130,7 +146,7 @@
       "Marketing & Communications"
     ],
     "postedAt": "2026-11-25T17:55:59-05:00",
-    "scrapedAt": "2026-12-03T21:02:23.357Z",
+    "scrapedAt": "2026-12-04T10:43:09.291Z",
     "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi",
     "region": "ww",
     "employmentType": "full-time"
@@ -148,25 +164,8 @@
       "Product"
     ],
     "postedAt": "2026-11-23T20:17:27.614Z",
-    "scrapedAt": "2026-12-03T21:03:23.737Z",
+    "scrapedAt": "2026-12-04T10:43:53.974Z",
     "description": "🌎 About Us\nTeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We’ve been setting the standard in youth sports technology since we were",
-    "region": "ww",
-    "employmentType": "full-time"
-  },
-  {
-    "id": "greenhouse_ppar4d",
-    "title": "Brand Designer III",
-    "company": "Agility Robotics",
-    "companyLogo": "https://www.google.com/s2/favicons?domain=agilityrobotics.com&sz=128",
-    "category": "creative",
-    "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6267614004",
-    "source": "greenhouse",
-    "tags": [
-      "Marketing"
-    ],
-    "postedAt": "2026-11-23T13:41:29-05:00",
-    "scrapedAt": "2026-12-03T21:02:20.660Z",
-    "description": "Agility’s commercially deployed humanoids operate alongside teams in warehouses, manufacturing facilities, and distribution centers—tackling physically demanding and repetitive tasks while enabling wo",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -182,7 +181,7 @@
       "Product"
     ],
     "postedAt": "2026-11-19T16:00:13-05:00",
-    "scrapedAt": "2026-12-03T21:02:53.273Z",
+    "scrapedAt": "2026-12-04T10:43:42.463Z",
     "description": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’",
     "region": "ww",
     "employmentType": "full-time"
@@ -199,7 +198,7 @@
       "Product & Engineering"
     ],
     "postedAt": "2026-11-19T14:33:37-05:00",
-    "scrapedAt": "2026-12-03T21:02:53.272Z",
+    "scrapedAt": "2026-12-04T10:43:42.462Z",
     "description": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’",
     "region": "ww",
     "employmentType": "full-time"
@@ -216,7 +215,7 @@
       "8812 UX Research"
     ],
     "postedAt": "2026-11-19T12:10:02-05:00",
-    "scrapedAt": "2026-12-03T21:01:50.374Z",
+    "scrapedAt": "2026-12-04T10:42:32.721Z",
     "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept",
     "region": "ww",
     "employmentType": "full-time"
@@ -233,7 +232,7 @@
       "Growth"
     ],
     "postedAt": "2026-11-18T14:11:14-05:00",
-    "scrapedAt": "2026-12-03T21:02:30.299Z",
+    "scrapedAt": "2026-12-04T10:43:17.410Z",
     "description": "Fingerprint empowers enterprises to detect and stop online fraud with the world’s most accurate device intelligence. We lead our industry with bleeding-edge identification capabilities and work on tur",
     "region": "ww",
     "employmentType": "full-time"
@@ -250,7 +249,7 @@
       "Design"
     ],
     "postedAt": "2026-11-17T10:32:34-05:00",
-    "scrapedAt": "2026-12-03T21:02:13.489Z",
+    "scrapedAt": "2026-12-04T10:42:57.243Z",
     "description": "Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems that",
     "region": "ww",
     "employmentType": "full-time"
@@ -267,7 +266,7 @@
       "Landor"
     ],
     "postedAt": "2026-11-17T09:36:28-05:00",
-    "scrapedAt": "2026-12-03T21:03:00.801Z",
+    "scrapedAt": "2026-12-04T10:43:50.357Z",
     "description": "We are Landor, part of WPP World leading brand experts, underpinned by the most expansive strategic &amp; creative capabilities in our category. We make brands more valuable and less vulnerable. We bu",
     "region": "ww",
     "employmentType": "full-time"
@@ -284,7 +283,7 @@
       "Product Design"
     ],
     "postedAt": "2026-11-16T06:06:00-05:00",
-    "scrapedAt": "2026-12-03T21:02:37.535Z",
+    "scrapedAt": "2026-12-04T10:43:25.173Z",
     "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment",
     "region": "ww",
     "employmentType": "full-time"
@@ -301,7 +300,7 @@
       "Product Design"
     ],
     "postedAt": "2026-11-16T06:06:00-05:00",
-    "scrapedAt": "2026-12-03T21:02:37.535Z",
+    "scrapedAt": "2026-12-04T10:43:25.174Z",
     "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment",
     "region": "ww",
     "employmentType": "full-time"
@@ -318,7 +317,7 @@
       "Product"
     ],
     "postedAt": "2026-11-13",
-    "scrapedAt": "2026-12-03T21:01:48.627Z",
+    "scrapedAt": "2026-12-04T10:42:30.853Z",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -334,7 +333,7 @@
       "LAM Engineering"
     ],
     "postedAt": "2026-11-10T15:08:12-05:00",
-    "scrapedAt": "2026-12-03T21:02:28.793Z",
+    "scrapedAt": "2026-12-04T10:43:15.811Z",
     "description": "Londrina, Brasil - Híbrido Na Platform Science, trabalhamos para conectar tudo que se move. Fundada em 2015, somos uma plataforma de IoT aberta que faz parcerias com frotas inovadoras, desenvolvedores",
     "region": "ww",
     "employmentType": "full-time"
@@ -351,7 +350,7 @@
       "610 Product"
     ],
     "postedAt": "2026-11-10T13:19:39-05:00",
-    "scrapedAt": "2026-12-03T21:01:55.381Z",
+    "scrapedAt": "2026-12-04T10:42:38.431Z",
     "description": "We offer a hybrid work environment. Most US-based positions can also be performed remotely (any exceptions will be noted in the Minimum Qualifications below.) Our Mission: To actively connect people t",
     "region": "ww",
     "employmentType": "full-time"
@@ -368,7 +367,7 @@
       "Product & Technology"
     ],
     "postedAt": "2026-11-06T17:40:31-05:00",
-    "scrapedAt": "2026-12-03T21:01:58.511Z",
+    "scrapedAt": "2026-12-04T10:42:41.980Z",
     "description": "Location: Remote Duration: Permanent Hours: Full time Summary The Wikimedia Foundation is a non-profit organization supporting Wikipedia and other Wiki projects. The Foundation operates one of the wor",
     "region": "ww",
     "employmentType": "full-time"
@@ -385,7 +384,7 @@
       "00 - Departamento Genérico - Seleccionar está opción roles de Marzo 2026 en adelante"
     ],
     "postedAt": "2026-11-06T10:51:36-05:00",
-    "scrapedAt": "2026-12-03T21:02:07.088Z",
+    "scrapedAt": "2026-12-04T10:42:50.355Z",
     "description": "Objetivo del Rol El Product Designer Staff es un líder en diseño con un alto nivel de especialización, encargado de elevar la calidad del diseño y aportar un pensamiento estratégico en una o varias ár",
     "region": "ww",
     "employmentType": "full-time"
@@ -403,7 +402,7 @@
       "Products"
     ],
     "postedAt": "2026-11-05T15:34:50.924Z",
-    "scrapedAt": "2026-12-03T21:01:51.345Z",
+    "scrapedAt": "2026-12-04T10:42:33.751Z",
     "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governan",
     "region": "ww",
     "employmentType": "full-time"
@@ -420,7 +419,7 @@
       "Creative"
     ],
     "postedAt": "2026-11-05T05:03:00-05:00",
-    "scrapedAt": "2026-12-03T21:03:00.801Z",
+    "scrapedAt": "2026-12-04T10:43:50.357Z",
     "description": "Do you think in systems rather than individual screens? Do you love turning complex requirements into clear structures, reusable patterns and compelling experiences? Then this role could be the perfec",
     "region": "ww",
     "employmentType": "full-time"
@@ -438,7 +437,7 @@
       "Crypto Banter"
     ],
     "postedAt": "2026-11-05T07:46:47.432Z",
-    "scrapedAt": "2026-12-03T21:05:54.808Z",
+    "scrapedAt": "2026-12-04T10:45:18.623Z",
     "region": "ww",
     "employmentType": "full-time"
   }
