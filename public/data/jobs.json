@@ -1,5 +1,56 @@
 [
   {
+    "id": "greenhouse_yvfllb",
+    "title": "Senior Product Designer - Mobile",
+    "company": "Ebury",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=ebury.com&sz=128",
+    "category": "creative",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006123101",
+    "source": "greenhouse",
+    "tags": [
+      "Product Design"
+    ],
+    "postedAt": "2026-12-18T10:03:31-05:00",
+    "scrapedAt": "2026-12-18T18:15:09.390Z",
+    "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment",
+    "region": "ww",
+    "employmentType": "full-time"
+  },
+  {
+    "id": "greenhouse_yvhijw",
+    "title": "Senior Product Designer - Onboarding & Activation",
+    "company": "Ebury",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=ebury.com&sz=128",
+    "category": "creative",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006120101",
+    "source": "greenhouse",
+    "tags": [
+      "Product Design"
+    ],
+    "postedAt": "2026-12-18T10:03:31-05:00",
+    "scrapedAt": "2026-12-18T18:15:09.391Z",
+    "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment",
+    "region": "ww",
+    "employmentType": "full-time"
+  },
+  {
+    "id": "greenhouse_7c95mv",
+    "title": "Freelance - Senior, Visual Design - Creative",
+    "company": "DEPT®",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=dept.com&sz=128",
+    "category": "creative",
+    "url": "https://job-boards.greenhouse.io/dept/jobs/8500570",
+    "source": "greenhouse",
+    "tags": [
+      "Visual Design"
+    ],
+    "postedAt": "2026-12-18T08:22:27-05:00",
+    "scrapedAt": "2026-12-18T18:15:06.938Z",
+    "description": "WHY DEPT®? We are a Growth Invention company built to help the world’s most ambitious brands grow faster. Operating at the intersection of technology and marketing, we create what is next by pioneerin",
+    "region": "ww",
+    "employmentType": "full-time"
+  },
+  {
     "id": "himalayas_rcmgn6",
     "title": "Automotive Design Lead, Machined Parts and GD&T",
     "company": "micro1",
@@ -18,32 +69,27 @@
     ],
     "salary": "USD 100 - 200",
     "postedAt": "2026-12-18T13:00:08.000Z",
-    "scrapedAt": "2026-12-18T14:33:26.908Z",
+    "scrapedAt": "2026-12-18T18:20:19.891Z",
     "description": "Role Title: Automotive Design Lead, Machined Parts and GD&T Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $100 -$200/hour Duration: Initial phase of 20 part packages; producti",
     "region": "ww",
     "employmentType": "Contractor"
   },
   {
-    "id": "himalayas_xcip2o",
-    "title": "Business Copywriter and Storyteller",
-    "company": "Kinship Ventures",
-    "companyLogo": "https://cdn-images.himalayas.app/pmhe2oz9dz2yoxjq79nwb9zgx6gq",
+    "id": "greenhouse_7c95is",
+    "title": "Freelance - Principal, Visual Design - Creative",
+    "company": "DEPT®",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=dept.com&sz=128",
     "category": "creative",
-    "url": "https://himalayas.app/companies/kinship-ventures/jobs/business-copywriter-and-storyteller?utm_source=api",
-    "source": "himalayas",
+    "url": "https://job-boards.greenhouse.io/dept/jobs/8500528",
+    "source": "greenhouse",
     "tags": [
-      "Business-Copywriter",
-      "Content-Writer",
-      "Business-Writing",
-      "Copywriter",
-      "Ghost-Writer"
+      "Visual Design"
     ],
-    "salary": "USD 15 - 20",
-    "postedAt": "2026-12-18T12:46:35.000Z",
-    "scrapedAt": "2026-12-18T14:33:26.909Z",
-    "description": "Part-time · Contractor · Remote · Hourly salary: $15 to $20 USD Worldwide, with partial overlap with Pacific Time required About the role You are the business writer behind Moj Mahdara and her compani",
+    "postedAt": "2026-12-18T07:58:42-05:00",
+    "scrapedAt": "2026-12-18T18:15:06.938Z",
+    "description": "WHY DEPT®? We are a Growth Invention company built to help the world’s most ambitious brands grow faster. Operating at the intersection of technology and marketing, we create what is next by pioneerin",
     "region": "ww",
-    "employmentType": "Contractor"
+    "employmentType": "full-time"
   },
   {
     "id": "greenhouse_q0i3h1",
@@ -57,7 +103,7 @@
       "Product & Technology"
     ],
     "postedAt": "2026-12-17T18:12:24-05:00",
-    "scrapedAt": "2026-12-18T14:27:06.042Z",
+    "scrapedAt": "2026-12-18T18:14:09.778Z",
     "description": "Location: Remote Duration: Permanent Hours: Full time Summary The Wikimedia Foundation is a non-profit organization supporting Wikipedia and other Wiki projects. The Foundation operates one of the wor",
     "region": "ww",
     "employmentType": "full-time"
@@ -74,7 +120,7 @@
       "Product Design"
     ],
     "postedAt": "2026-12-16T15:00:57-05:00",
-    "scrapedAt": "2026-12-18T14:27:22.724Z",
+    "scrapedAt": "2026-12-18T18:14:43.137Z",
     "description": "📌 At a glance Role : Senior individual contributor owning product design for the Data &amp; Integrations platform, working day to day with a Product Manager and an engineering team Reports to : Princ",
     "region": "ww",
     "employmentType": "full-time"
@@ -91,7 +137,7 @@
       "Design "
     ],
     "postedAt": "2026-12-15T21:18:58-05:00",
-    "scrapedAt": "2026-12-18T14:27:37.743Z",
+    "scrapedAt": "2026-12-18T18:15:01.190Z",
     "description": "About Figure We’re Figure (Nasdaq: FIGR), and we’re building the future of capital markets with blockchain and AI. We make lending faster and cheaper for everyone by automating the origination process",
     "region": "ww",
     "employmentType": "full-time"
@@ -108,7 +154,7 @@
       "8812 UX Research"
     ],
     "postedAt": "2026-12-15T17:30:19-05:00",
-    "scrapedAt": "2026-12-18T14:26:57.766Z",
+    "scrapedAt": "2026-12-18T18:14:00.677Z",
     "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept",
     "region": "ww",
     "employmentType": "full-time"
@@ -125,7 +171,7 @@
       "Design"
     ],
     "postedAt": "2026-12-15T15:48:34-05:00",
-    "scrapedAt": "2026-12-18T14:27:20.103Z",
+    "scrapedAt": "2026-12-18T18:14:40.321Z",
     "description": "Reimagine the infrastructure of cancer care within a community that values integrity, inspires growth, and is uniquely positioned to create a more modern, connected oncology ecosystem. We're looking f",
     "region": "ww",
     "employmentType": "full-time"
@@ -142,7 +188,7 @@
       "Design"
     ],
     "postedAt": "2026-12-15T15:48:34-05:00",
-    "scrapedAt": "2026-12-18T14:27:20.106Z",
+    "scrapedAt": "2026-12-18T18:14:40.325Z",
     "description": "Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems that",
     "region": "ww",
     "employmentType": "full-time"
@@ -159,7 +205,7 @@
       "Landor"
     ],
     "postedAt": "2026-12-15T04:24:11-05:00",
-    "scrapedAt": "2026-12-18T14:28:26.254Z",
+    "scrapedAt": "2026-12-18T18:15:36.584Z",
     "description": "We are Landor, part of WPP World leading brand experts, underpinned by the most expansive strategic &amp; creative capabilities in our category. We make brands more valuable and less vulnerable. We bu",
     "region": "ww",
     "employmentType": "full-time"
@@ -176,7 +222,7 @@
       "Creative"
     ],
     "postedAt": "2026-12-15T04:24:11-05:00",
-    "scrapedAt": "2026-12-18T14:28:26.255Z",
+    "scrapedAt": "2026-12-18T18:15:36.585Z",
     "description": "Do you think in systems rather than individual screens? Do you love turning complex requirements into clear structures, reusable patterns and compelling experiences? Then this role could be the perfec",
     "region": "ww",
     "employmentType": "full-time"
@@ -193,7 +239,7 @@
       "939 Marketing - Creative Design"
     ],
     "postedAt": "2026-12-14T15:55:55-05:00",
-    "scrapedAt": "2026-12-18T14:27:07.947Z",
+    "scrapedAt": "2026-12-18T18:14:11.941Z",
     "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebra",
     "region": "ww",
     "employmentType": "full-time"
@@ -210,7 +256,7 @@
       "Product"
     ],
     "postedAt": "2026-12-14T14:13:42-05:00",
-    "scrapedAt": "2026-12-18T14:28:18.788Z",
+    "scrapedAt": "2026-12-18T18:15:28.313Z",
     "description": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’",
     "region": "ww",
     "employmentType": "full-time"
@@ -227,7 +273,7 @@
       "Marketing & Communications"
     ],
     "postedAt": "2026-12-12T18:48:43-05:00",
-    "scrapedAt": "2026-12-18T14:27:30.279Z",
+    "scrapedAt": "2026-12-18T18:14:50.586Z",
     "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi",
     "region": "ww",
     "employmentType": "full-time"
@@ -244,7 +290,7 @@
       "Marketing & Communications"
     ],
     "postedAt": "2026-12-12T18:48:43-05:00",
-    "scrapedAt": "2026-12-18T14:27:30.488Z",
+    "scrapedAt": "2026-12-18T18:14:50.797Z",
     "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi",
     "region": "ww",
     "employmentType": "full-time"
@@ -261,7 +307,7 @@
       "Design"
     ],
     "postedAt": "2026-12-10T14:21:47-05:00",
-    "scrapedAt": "2026-12-18T14:27:07.289Z",
+    "scrapedAt": "2026-12-18T18:14:11.122Z",
     "description": "We are open to remote candidates located within EST to GMT time zones. At Metalab, we partner with companies ready to change the world—helping them create products that improve lives, reshape markets,",
     "region": "ww",
     "employmentType": "full-time"
@@ -278,7 +324,7 @@
       "Uresta"
     ],
     "postedAt": "2026-12-09T22:21:41.967Z",
-    "scrapedAt": "2026-12-18T14:29:23.506Z",
+    "scrapedAt": "2026-12-18T18:16:51.572Z",
     "description": "Bloom is a full-service workplace design consultancy, and we're excited to represent our client in their search  to support them. As Talent Advisors, we'll be your point of contact throughout the recr",
     "region": "ww",
     "employmentType": "full-time"
@@ -295,7 +341,7 @@
       "Reactor Engineering"
     ],
     "postedAt": "2026-12-09T16:15:35-05:00",
-    "scrapedAt": "2026-12-18T14:27:31.268Z",
+    "scrapedAt": "2026-12-18T18:14:51.590Z",
     "description": "Thanks for your interest in Oklo! We are searching for a Senior Core Design Engineer to join our engineering team. Position Description Senior Core Design Engineers at Oklo are responsible for designi",
     "region": "ww",
     "employmentType": "full-time"
@@ -312,7 +358,7 @@
       "Reactor Engineering"
     ],
     "postedAt": "2026-12-09T16:14:24-05:00",
-    "scrapedAt": "2026-12-18T14:27:31.258Z",
+    "scrapedAt": "2026-12-18T18:14:51.578Z",
     "description": "Thanks for your interest in Oklo! We are searching for a Core Design Engineer II to join our engineering team. Position Description Core Design Engineers at Oklo are responsible for designing performa",
     "region": "ww",
     "employmentType": "full-time"
@@ -329,7 +375,7 @@
       "Design"
     ],
     "postedAt": "2026-12-09T04:36:21.949Z",
-    "scrapedAt": "2026-12-18T14:31:15.528Z",
+    "scrapedAt": "2026-12-18T18:18:27.523Z",
     "description": "Who we are:\n\nNitra's mission is to build a more efficient healthcare system and the technology that makes it possible.  Our goal is to provide an ecosystem of fintech and software solutions that help ",
     "region": "ww",
     "employmentType": "full-time"
@@ -346,7 +392,7 @@
       "Design"
     ],
     "postedAt": "2026-12-09T04:35:03.527Z",
-    "scrapedAt": "2026-12-18T14:31:15.528Z",
+    "scrapedAt": "2026-12-18T18:18:27.523Z",
     "description": "Who we are: \n\nNitra's mission is to build a more efficient healthcare system and the technology that makes it possible.  Our goal is to provide an ecosystem of fintech and software solutions that help",
     "region": "ww",
     "employmentType": "full-time"
@@ -363,7 +409,7 @@
       "610 Product"
     ],
     "postedAt": "2026-12-08T15:17:09-05:00",
-    "scrapedAt": "2026-12-18T14:27:02.924Z",
+    "scrapedAt": "2026-12-18T18:14:06.300Z",
     "description": "We offer a hybrid work environment. Most US-based positions can also be performed remotely (any exceptions will be noted in the Minimum Qualifications below.) Our Mission: To actively connect people t",
     "region": "ww",
     "employmentType": "full-time"
@@ -380,7 +426,7 @@
       "Growth"
     ],
     "postedAt": "2026-12-07T15:51:47-05:00",
-    "scrapedAt": "2026-12-18T14:27:37.736Z",
+    "scrapedAt": "2026-12-18T18:15:01.176Z",
     "description": "Fingerprint empowers enterprises to detect and stop online fraud with the world’s most accurate device intelligence. We lead our industry with bleeding-edge identification capabilities and work on tur",
     "region": "ww",
     "employmentType": "full-time"
@@ -397,7 +443,7 @@
       "Marketing"
     ],
     "postedAt": "2026-12-07",
-    "scrapedAt": "2026-12-18T14:26:56.011Z",
+    "scrapedAt": "2026-12-18T18:13:58.956Z",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -413,7 +459,7 @@
       "Sales Strategy - Media"
     ],
     "postedAt": "2026-12-04T17:14:30-05:00",
-    "scrapedAt": "2026-12-18T14:28:03.768Z",
+    "scrapedAt": "2026-12-18T18:15:10.205Z",
     "description": "ARE YOU READY TO TAKE YOUR CAREER TO NEW HEIGHTS? ARE YOU SEEKING A NEW CHALLENGE IN A DYNAMIC SECTOR? This is a very exciting and highly innovative time here at Outside. OUR TRUE NORTH:Outside Intera",
     "region": "ww",
     "employmentType": "full-time"
@@ -430,7 +476,7 @@
       "Brand Content Strategy"
     ],
     "postedAt": "2026-12-04",
-    "scrapedAt": "2026-12-18T14:26:56.012Z",
+    "scrapedAt": "2026-12-18T18:13:58.808Z",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -446,7 +492,7 @@
       "Engenharia & Tecnologia"
     ],
     "postedAt": "2026-12-02T17:06:26-05:00",
-    "scrapedAt": "2026-12-18T14:28:11.086Z",
+    "scrapedAt": "2026-12-18T18:15:20.156Z",
     "description": "Sobre a Stone: Somos muito mais do que uma empresa de maquininhas! A Stone é uma empresa de tecnologia e serviços financeiros focada no(a) cliente. Nascemos com o propósito de ser protagonistas na tra",
     "region": "ww",
     "employmentType": "full-time"
@@ -463,7 +509,7 @@
       "400-Research and Development"
     ],
     "postedAt": "2026-12-01T03:18:52-05:00",
-    "scrapedAt": "2026-12-18T14:27:38.640Z",
+    "scrapedAt": "2026-12-18T18:15:02.130Z",
     "description": "About Ubiquiti At Ubiquiti Inc., we create technology platforms for Businesses, Smart Homes, and Internet Service Providers, driven by our goal to connect everyone, everywhere. To date, Ubiquiti has s",
     "region": "ww",
     "employmentType": "full-time"
@@ -481,7 +527,7 @@
       "Product"
     ],
     "postedAt": "2026-11-23T20:17:27.614Z",
-    "scrapedAt": "2026-12-18T14:28:06.821Z",
+    "scrapedAt": "2026-12-18T18:15:26.563Z",
     "description": "🌎 About Us\nTeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We’ve been setting the standard in youth sports technology since we were",
     "region": "ww",
     "employmentType": "full-time"
@@ -498,7 +544,7 @@
       "Product & Engineering"
     ],
     "postedAt": "2026-11-19T14:33:37-05:00",
-    "scrapedAt": "2026-12-18T14:28:18.788Z",
+    "scrapedAt": "2026-12-18T18:15:28.313Z",
     "description": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’",
     "region": "ww",
     "employmentType": "full-time"
