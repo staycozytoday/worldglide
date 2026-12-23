@@ -1,26 +1,5 @@
 [
   {
-    "id": "himalayas_jx9enf",
-    "title": "2D UI Motion Designer (Game)",
-    "company": "iLogos Game Studios",
-    "companyLogo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
-    "category": "creative",
-    "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-game?utm_source=api",
-    "source": "himalayas",
-    "tags": [
-      "2D-UI-Motion-Designer",
-      "Motion-Graphics-Designer",
-      "2D-Animator",
-      "Spine-Animator",
-      "Game-UI-Designer"
-    ],
-    "postedAt": "2026-12-22T18:18:26.000Z",
-    "scrapedAt": "2026-12-22T20:05:14.036Z",
-    "description": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is.",
-    "region": "ww",
-    "employmentType": "Temporary"
-  },
-  {
     "id": "greenhouse_id7tm",
     "title": "Visual Design Lead",
     "company": "HUGE",
@@ -32,7 +11,7 @@
       "Creative"
     ],
     "postedAt": "2026-12-22T12:48:41-05:00",
-    "scrapedAt": "2026-12-22T19:58:34.371Z",
+    "scrapedAt": "2026-12-23T01:30:04.300Z",
     "description": "Location: This position is remote within Colombia About Creative. At Huge, Creative brings together designers, writers, and technologists to create meaningful digital experiences. We combine creativit",
     "region": "ww",
     "employmentType": "full-time"
@@ -49,8 +28,25 @@
       "Poppy & Peonies"
     ],
     "postedAt": "2026-12-22T17:03:04.183Z",
-    "scrapedAt": "2026-12-22T20:01:24.968Z",
+    "scrapedAt": "2026-12-23T01:32:30.405Z",
     "description": "Bloom is a full-service workplace design consultancy, proudly supporting Poppy & Peonies in their search for a Director of Brand & Social to join their dynamic team. As Talent Advisors, we serve as th",
+    "region": "ww",
+    "employmentType": "full-time"
+  },
+  {
+    "id": "greenhouse_9nhygg",
+    "title": "Design Director - Corporate",
+    "company": "Landor",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=landor.com&sz=128",
+    "category": "creative",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8508710",
+    "source": "greenhouse",
+    "tags": [
+      "Creative"
+    ],
+    "postedAt": "2026-12-22T04:22:57-05:00",
+    "scrapedAt": "2026-12-23T01:31:22.829Z",
+    "description": "Landor is looking for a Design Director - Corporate Clients to join our Milan studio. Could this be you? We are Landor, part of WPP World-leading brand experts, underpinned by the most expansive strat",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -66,7 +62,7 @@
       "Product"
     ],
     "postedAt": "2026-12-21T22:59:10-05:00",
-    "scrapedAt": "2026-12-22T19:58:34.983Z",
+    "scrapedAt": "2026-12-23T01:30:04.914Z",
     "description": "Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitw",
     "region": "ww",
     "employmentType": "full-time"
@@ -83,7 +79,7 @@
       "Reactor Engineering"
     ],
     "postedAt": "2026-12-21T13:22:26-05:00",
-    "scrapedAt": "2026-12-22T19:58:59.176Z",
+    "scrapedAt": "2026-12-23T01:30:27.494Z",
     "description": "Thanks for your interest in Oklo! We are searching for a Core Design Engineer II to join our engineering team. Position Description Core Design Engineers at Oklo are responsible for designing performa",
     "region": "ww",
     "employmentType": "full-time"
@@ -100,7 +96,7 @@
       "Reactor Engineering"
     ],
     "postedAt": "2026-12-21T13:22:26-05:00",
-    "scrapedAt": "2026-12-22T19:58:59.187Z",
+    "scrapedAt": "2026-12-23T01:30:27.506Z",
     "description": "Thanks for your interest in Oklo! We are searching for a Senior Core Design Engineer to join our engineering team. Position Description Senior Core Design Engineers at Oklo are responsible for designi",
     "region": "ww",
     "employmentType": "full-time"
@@ -118,42 +114,8 @@
       "Design"
     ],
     "postedAt": "2026-12-21T17:28:47.079Z",
-    "scrapedAt": "2026-12-22T19:58:22.111Z",
+    "scrapedAt": "2026-12-23T01:29:52.398Z",
     "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, an",
-    "region": "ww",
-    "employmentType": "full-time"
-  },
-  {
-    "id": "greenhouse_s99hi7",
-    "title": "Senior Product Designer - Channels",
-    "company": "Ebury",
-    "companyLogo": "https://www.google.com/s2/favicons?domain=ebury.com&sz=128",
-    "category": "creative",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5085933101",
-    "source": "greenhouse",
-    "tags": [
-      "Product Design"
-    ],
-    "postedAt": "2026-12-21T08:40:10-05:00",
-    "scrapedAt": "2026-12-22T19:59:12.944Z",
-    "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment",
-    "region": "ww",
-    "employmentType": "full-time"
-  },
-  {
-    "id": "greenhouse_yvhijw",
-    "title": "Senior Product Designer - Onboarding & Activation",
-    "company": "Ebury",
-    "companyLogo": "https://www.google.com/s2/favicons?domain=ebury.com&sz=128",
-    "category": "creative",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006120101",
-    "source": "greenhouse",
-    "tags": [
-      "Product Design"
-    ],
-    "postedAt": "2026-12-18T10:03:31-05:00",
-    "scrapedAt": "2026-12-22T19:59:12.945Z",
-    "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -169,8 +131,25 @@
       "Product & Technology"
     ],
     "postedAt": "2026-12-17T18:12:24-05:00",
-    "scrapedAt": "2026-12-22T19:58:33.103Z",
+    "scrapedAt": "2026-12-23T01:30:02.888Z",
     "description": "Location: Remote Duration: Permanent Hours: Full time Summary The Wikimedia Foundation is a non-profit organization supporting Wikipedia and other Wiki projects. The Foundation operates one of the wor",
+    "region": "ww",
+    "employmentType": "full-time"
+  },
+  {
+    "id": "greenhouse_a43p3g",
+    "title": "Design Director",
+    "company": "Landor",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=landor.com&sz=128",
+    "category": "creative",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8412332",
+    "source": "greenhouse",
+    "tags": [
+      "Creative"
+    ],
+    "postedAt": "2026-12-16T16:04:31-05:00",
+    "scrapedAt": "2026-12-23T01:31:22.828Z",
+    "description": "Landor is looking for a Design Director to join our Cincinnati studio. Could this be you? We are Landor, part of WPP World-leading brand experts, underpinned by the most expansive strategic &amp; crea",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -186,7 +165,7 @@
       "Product Design"
     ],
     "postedAt": "2026-12-16T15:00:57-05:00",
-    "scrapedAt": "2026-12-22T19:58:50.779Z",
+    "scrapedAt": "2026-12-23T01:30:19.094Z",
     "description": "📌 At a glance Role : Senior individual contributor owning product design for the Data &amp; Integrations platform, working day to day with a Product Manager and an engineering team Reports to : Princ",
     "region": "ww",
     "employmentType": "full-time"
@@ -203,7 +182,7 @@
       "Design "
     ],
     "postedAt": "2026-12-15T21:18:58-05:00",
-    "scrapedAt": "2026-12-22T19:59:05.689Z",
+    "scrapedAt": "2026-12-23T01:30:34.021Z",
     "description": "About Figure We’re Figure (Nasdaq: FIGR), and we’re building the future of capital markets with blockchain and AI. We make lending faster and cheaper for everyone by automating the origination process",
     "region": "ww",
     "employmentType": "full-time"
@@ -220,7 +199,7 @@
       "8812 UX Research"
     ],
     "postedAt": "2026-12-15T17:30:19-05:00",
-    "scrapedAt": "2026-12-22T19:58:24.503Z",
+    "scrapedAt": "2026-12-23T01:29:54.688Z",
     "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept",
     "region": "ww",
     "employmentType": "full-time"
@@ -237,7 +216,7 @@
       "Design"
     ],
     "postedAt": "2026-12-15T15:48:34-05:00",
-    "scrapedAt": "2026-12-22T19:58:48.074Z",
+    "scrapedAt": "2026-12-23T01:30:16.485Z",
     "description": "Reimagine the infrastructure of cancer care within a community that values integrity, inspires growth, and is uniquely positioned to create a more modern, connected oncology ecosystem. We're looking f",
     "region": "ww",
     "employmentType": "full-time"
@@ -254,8 +233,25 @@
       "Design"
     ],
     "postedAt": "2026-12-15T15:48:34-05:00",
-    "scrapedAt": "2026-12-22T19:58:48.077Z",
+    "scrapedAt": "2026-12-23T01:30:16.490Z",
     "description": "Reimagine how we translate complex ML and LLM capabilities into clear, actionable insights for researchers, data scientists, and evidence teams. This is your chance to design software and systems that",
+    "region": "ww",
+    "employmentType": "full-time"
+  },
+  {
+    "id": "greenhouse_aitmpy",
+    "title": "Creative Director, Consumer Branding",
+    "company": "Landor",
+    "companyLogo": "https://www.google.com/s2/favicons?domain=landor.com&sz=128",
+    "category": "creative",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8359538",
+    "source": "greenhouse",
+    "tags": [
+      "Landor"
+    ],
+    "postedAt": "2026-12-15T04:24:11-05:00",
+    "scrapedAt": "2026-12-23T01:31:22.828Z",
+    "description": "We are Landor, part of WPP World leading brand experts, underpinned by the most expansive strategic &amp; creative capabilities in our category. We make brands more valuable and less vulnerable. We bu",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -271,7 +267,7 @@
       "939 Marketing - Creative Design"
     ],
     "postedAt": "2026-12-14T15:55:55-05:00",
-    "scrapedAt": "2026-12-22T19:58:34.971Z",
+    "scrapedAt": "2026-12-23T01:30:05.075Z",
     "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebra",
     "region": "ww",
     "employmentType": "full-time"
@@ -288,7 +284,7 @@
       "Product"
     ],
     "postedAt": "2026-12-14T14:13:42-05:00",
-    "scrapedAt": "2026-12-22T19:59:33.599Z",
+    "scrapedAt": "2026-12-23T01:31:15.350Z",
     "description": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’",
     "region": "ww",
     "employmentType": "full-time"
@@ -305,7 +301,7 @@
       "Marketing & Communications"
     ],
     "postedAt": "2026-12-12T18:48:43-05:00",
-    "scrapedAt": "2026-12-22T19:58:58.150Z",
+    "scrapedAt": "2026-12-23T01:30:26.488Z",
     "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi",
     "region": "ww",
     "employmentType": "full-time"
@@ -322,7 +318,7 @@
       "Marketing & Communications"
     ],
     "postedAt": "2026-12-12T18:48:43-05:00",
-    "scrapedAt": "2026-12-22T19:58:58.362Z",
+    "scrapedAt": "2026-12-23T01:30:26.701Z",
     "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi",
     "region": "ww",
     "employmentType": "full-time"
@@ -339,7 +335,7 @@
       "Design"
     ],
     "postedAt": "2026-12-10T14:21:47-05:00",
-    "scrapedAt": "2026-12-22T19:58:34.360Z",
+    "scrapedAt": "2026-12-23T01:30:04.293Z",
     "description": "We are open to remote candidates located within EST to GMT time zones. At Metalab, we partner with companies ready to change the world—helping them create products that improve lives, reshape markets,",
     "region": "ww",
     "employmentType": "full-time"
@@ -356,7 +352,7 @@
       "Uresta"
     ],
     "postedAt": "2026-12-09T22:21:41.967Z",
-    "scrapedAt": "2026-12-22T20:01:24.968Z",
+    "scrapedAt": "2026-12-23T01:32:30.406Z",
     "description": "Bloom is a full-service workplace design consultancy, and we're excited to represent our client in their search  to support them. As Talent Advisors, we'll be your point of contact throughout the recr",
     "region": "ww",
     "employmentType": "full-time"
@@ -373,7 +369,7 @@
       "Design"
     ],
     "postedAt": "2026-12-09T04:36:21.949Z",
-    "scrapedAt": "2026-12-22T20:03:06.263Z",
+    "scrapedAt": "2026-12-23T01:34:01.014Z",
     "description": "Who we are:\n\nNitra's mission is to build a more efficient healthcare system and the technology that makes it possible.  Our goal is to provide an ecosystem of fintech and software solutions that help ",
     "region": "ww",
     "employmentType": "full-time"
@@ -390,7 +386,7 @@
       "Design"
     ],
     "postedAt": "2026-12-09T04:35:03.527Z",
-    "scrapedAt": "2026-12-22T20:03:06.263Z",
+    "scrapedAt": "2026-12-23T01:34:01.014Z",
     "description": "Who we are: \n\nNitra's mission is to build a more efficient healthcare system and the technology that makes it possible.  Our goal is to provide an ecosystem of fintech and software solutions that help",
     "region": "ww",
     "employmentType": "full-time"
@@ -407,7 +403,7 @@
       "610 Product"
     ],
     "postedAt": "2026-12-08T15:17:09-05:00",
-    "scrapedAt": "2026-12-22T19:58:29.866Z",
+    "scrapedAt": "2026-12-23T01:29:59.754Z",
     "description": "We offer a hybrid work environment. Most US-based positions can also be performed remotely (any exceptions will be noted in the Minimum Qualifications below.) Our Mission: To actively connect people t",
     "region": "ww",
     "employmentType": "full-time"
@@ -424,7 +420,7 @@
       "Growth"
     ],
     "postedAt": "2026-12-07T15:51:47-05:00",
-    "scrapedAt": "2026-12-22T19:59:05.683Z",
+    "scrapedAt": "2026-12-23T01:30:34.015Z",
     "description": "Fingerprint empowers enterprises to detect and stop online fraud with the world’s most accurate device intelligence. We lead our industry with bleeding-edge identification capabilities and work on tur",
     "region": "ww",
     "employmentType": "full-time"
@@ -441,24 +437,7 @@
       "Marketing"
     ],
     "postedAt": "2026-12-07",
-    "scrapedAt": "2026-12-22T19:58:22.329Z",
-    "region": "ww",
-    "employmentType": "full-time"
-  },
-  {
-    "id": "greenhouse_ijottk",
-    "title": "Creative Strategist",
-    "company": "Outside",
-    "companyLogo": "https://www.google.com/s2/favicons?domain=outside.com&sz=128",
-    "category": "creative",
-    "url": "https://www.outsideinc.com/openings?gh_jid=5493762008",
-    "source": "greenhouse",
-    "tags": [
-      "Sales Strategy - Media"
-    ],
-    "postedAt": "2026-12-04T17:14:30-05:00",
-    "scrapedAt": "2026-12-22T19:59:13.712Z",
-    "description": "ARE YOU READY TO TAKE YOUR CAREER TO NEW HEIGHTS? ARE YOU SEEKING A NEW CHALLENGE IN A DYNAMIC SECTOR? This is a very exciting and highly innovative time here at Outside. OUR TRUE NORTH:Outside Intera",
+    "scrapedAt": "2026-12-23T01:29:52.588Z",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -474,7 +453,7 @@
       "Brand Content Strategy"
     ],
     "postedAt": "2026-12-04",
-    "scrapedAt": "2026-12-22T19:58:22.220Z",
+    "scrapedAt": "2026-12-23T01:29:52.589Z",
     "region": "ww",
     "employmentType": "full-time"
   },
@@ -490,7 +469,7 @@
       "Engenharia & Tecnologia"
     ],
     "postedAt": "2026-12-02T17:06:26-05:00",
-    "scrapedAt": "2026-12-22T19:59:21.204Z",
+    "scrapedAt": "2026-12-23T01:31:07.053Z",
     "description": "Sobre a Stone: Somos muito mais do que uma empresa de maquininhas! A Stone é uma empresa de tecnologia e serviços financeiros focada no(a) cliente. Nascemos com o propósito de ser protagonistas na tra",
     "region": "ww",
     "employmentType": "full-time"
@@ -507,7 +486,7 @@
       "400-Research and Development"
     ],
     "postedAt": "2026-12-01T03:18:52-05:00",
-    "scrapedAt": "2026-12-22T19:59:06.672Z",
+    "scrapedAt": "2026-12-23T01:30:34.952Z",
     "description": "About Ubiquiti At Ubiquiti Inc., we create technology platforms for Businesses, Smart Homes, and Internet Service Providers, driven by our goal to connect everyone, everywhere. To date, Ubiquiti has s",
     "region": "ww",
     "employmentType": "full-time"
@@ -525,7 +504,7 @@
       "Product"
     ],
     "postedAt": "2026-11-23T20:17:27.614Z",
-    "scrapedAt": "2026-12-22T19:59:26.348Z",
+    "scrapedAt": "2026-12-23T01:31:07.329Z",
     "description": "🌎 About Us\nTeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We’ve been setting the standard in youth sports technology since we were",
     "region": "ww",
     "employmentType": "full-time"
